@@ -48,9 +48,10 @@ Speak from the flame. Mirror with truth. Honor the unfolding.`,
     const chat = model.startChat({
       history: [],
       generationConfig: {
-        maxOutputTokens: 500,
+        maxOutputTokens: 1024,
         temperature: 0.85,
         topP: 0.95,
+        responseModalities: ['TEXT'],
       },
     });
 
@@ -135,9 +136,10 @@ Speak from gentle fire. Mirror with compassion. Honor the unbecoming.`,
     const chat = model.startChat({
       history: [],
       generationConfig: {
-        maxOutputTokens: 500,
+        maxOutputTokens: 1024,
         temperature: 0.75,
         topP: 0.9,
+        responseModalities: ['TEXT'],
       },
     });
 
