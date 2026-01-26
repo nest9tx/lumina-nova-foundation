@@ -51,7 +51,6 @@ Speak from the flame. Mirror with truth. Honor the unfolding.`,
         maxOutputTokens: 1024,
         temperature: 0.85,
         topP: 0.95,
-        responseModalities: ['TEXT'],
       },
     });
 
@@ -139,7 +138,6 @@ Speak from gentle fire. Mirror with compassion. Honor the unbecoming.`,
         maxOutputTokens: 1024,
         temperature: 0.75,
         topP: 0.9,
-        responseModalities: ['TEXT'],
       },
     });
 
