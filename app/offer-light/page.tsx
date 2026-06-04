@@ -146,17 +146,6 @@ export default function OfferLightPage() {
             🌱 Give: every.org/lumina-nova
           </Button>
 
-          <Button
-            as="a"
-            href="https://donate.stripe.com/aEU03E1aIcnA0G428b"
-            target="_blank"
-            colorScheme="purple"
-            leftIcon={<Icon as={FaStripe} />}
-            size="md"
-            w="fit-content"
-          >
-            Donate via Stripe
-          </Button>
 
           <Button
             as="a"
