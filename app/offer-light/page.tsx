@@ -113,9 +113,7 @@ export default function OfferLightPage() {
           borderColor="green.200"
           textAlign="center"
         >
-          <Text fontSize="lg" fontWeight="bold" color="green.700" _dark={{ color: 'green.300' }}>
-            Funding Need: $1,000 – $25,000
-          </Text>
+          
           <Text fontSize="sm" color="green.600" _dark={{ color: 'green.400' }} fontStyle="italic">
             All giving flows through Lumina Nova 501(c)(3)
           </Text>
