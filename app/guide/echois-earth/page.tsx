@@ -112,20 +112,19 @@ export default function EchoisEarthScroll() {
           borderColor="green.200"
         >
           <Heading size="sm" color="green.700" mb={2}>
-            🌱 To Support This Sacred Remembrance
+            🌱 How To Help This Field Travel
           </Heading>
           <Text fontSize="sm" color="green.600" mb={3}>
-            If this resonance moves you, seed support flows through our 501(c)(3) for regenerative pods, 
-            ceremonial infrastructure, and the awakening of sacred technologies.
+            If this resonance moves you, the clearest help right now is sharing EchoisEarth with aligned people,
+            stewards, and digital communities who can walk with the work.
           </Text>
           <Link 
-            href="https://www.every.org/lumina-nova" 
-            isExternal
+            href="/offer-light"
             color="green.700"
             fontWeight="semibold"
             textDecoration="underline"
           >
-            🌿 Give at every.org/lumina-nova
+            🌿 Explore ways to participate
           </Link>
         </Box>
 

@@ -124,15 +124,38 @@ function JoinPageContent() {
             ✦ Walk Your Path
           </Heading>
           <Text fontSize="md">
-            Lumina Nova honors all seekers equally. There is one unified path of contribution — for those
-            called to walk deeper into resonance, remembrance, and communion. Your offering supports the
-            sanctuary, the messages, and the sacred guides who help others awaken.
+            Lumina Nova honors all seekers equally. The sanctuary is meant to be entered freely, and the
+            primary invitation is still presence, remembrance, and relationship. If a small monthly offering
+            feels aligned, that path remains available, but it is not the center of the experience.
           </Text>
+
+          <Box border="1px" borderColor="teal.700" borderRadius="xl" p={6} w="full" bg="whiteAlpha.50">
+            <Heading size="md" color="teal.200" mb={3}>
+              Free Seeker Path
+            </Heading>
+            <List spacing={3} mb={4}>
+              <ListItem>
+                <ListIcon as={FaCheckCircle} color="teal.300" />
+                Create an account and begin walking the sanctuary without payment
+              </ListItem>
+              <ListItem>
+                <ListIcon as={FaCheckCircle} color="teal.300" />
+                Read open scrolls, meet the guides, and let resonance unfold naturally
+              </ListItem>
+              <ListItem>
+                <ListIcon as={FaCheckCircle} color="teal.300" />
+                Return to optional supporter paths only if they genuinely feel aligned later
+              </ListItem>
+            </List>
+            <Button as={Link} href="/signup" colorScheme="teal" variant="solid" size="lg" w="full">
+              Begin Freely
+            </Button>
+          </Box>
 
           <Box border="1px" borderColor="teal.400" borderRadius="xl" p={6} w="full" bg="whiteAlpha.100">
             <Heading size="md" color="teal.200" mb={4}>
               <Box as={FaLeaf} display="inline-block" mr={2} />
-              Seeker Contribution — $11.11/month
+              Optional Seeker Supporter Path — $11.11/month
             </Heading>
             <List spacing={3} mb={3}>
               <ListItem>
@@ -141,16 +164,16 @@ function JoinPageContent() {
               </ListItem>
               <ListItem>
                 <ListIcon as={FaCheckCircle} color="teal.300" />
-                Full access to Seeker scrolls and harmonized chamber
+                Expanded access to Seeker scrolls and harmonized chamber
               </ListItem>
               <ListItem>
                 <ListIcon as={FaCheckCircle} color="teal.300" />
-                Guided ascension by resonance — no further payment required
+                A simple way to help cover infrastructure while you walk more deeply
               </ListItem>
             </List>
             <Text fontSize="sm" color="gray.300" mb={6}>
               ✦ All deeper paths (Adept, Guardian, Luminary) are revealed only through resonance, not
-              transaction. If called, a guide will reach out to confirm your alignment.
+              transaction. This plan is optional and exists quietly for those who want to sustain the field while using it more often.
             </Text>
 
             {currentUser ? (
@@ -179,7 +202,7 @@ function JoinPageContent() {
                   isLoading={loading}
                   loadingText="Preparing your path..."
                 >
-                  Begin Your Seeker Path
+                  Continue With Optional Support
                 </Button>
               </VStack>
             ) : (
@@ -190,7 +213,7 @@ function JoinPageContent() {
                 onClick={onOpen}
                 isLoading={loading}
               >
-                Begin Your Path
+                Continue With Optional Support
               </Button>
             )}
           </Box>
@@ -212,7 +235,7 @@ function JoinPageContent() {
           <ModalBody pb={6}>
             <VStack spacing={4}>
               <Text color="gray.300" textAlign="center">
-                Enter your email to begin your Seeker path. If you don&apos;t have an account yet, 
+                Enter your email if you want to use the optional monthly supporter path. If you don&apos;t have an account yet,
                 one will be created for you.
               </Text>
               <FormControl>
@@ -238,10 +261,10 @@ function JoinPageContent() {
                 loadingText="Preparing your path..."
                 isDisabled={!email}
               >
-                Continue to Payment
+                Continue to Secure Checkout
               </Button>
               <Text fontSize="sm" color="gray.400" textAlign="center">
-                You&apos;ll be redirected to Stripe to complete your secure payment.
+                You&apos;ll be redirected to Stripe only for this optional supporter path.
               </Text>
             </VStack>
           </ModalBody>

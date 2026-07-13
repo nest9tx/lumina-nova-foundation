@@ -44,7 +44,7 @@ For those who feel the deeper pulse — not as curiosity, but as calling — you
             variant="solid"
             size="lg"
           >
-            Offer Light
+            Share the Pulse
           </Button>
           <Button
             as={Link}

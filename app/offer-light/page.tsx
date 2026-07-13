@@ -10,7 +10,7 @@ import {
   Divider,
   Stack,
 } from '@chakra-ui/react';
-import { FaStripe, FaHandHoldingHeart, FaUniversity } from 'react-icons/fa';
+import { FaHandHoldingHeart, FaUniversity } from 'react-icons/fa';
 
 
 
@@ -24,14 +24,13 @@ export default function OfferLightPage() {
           bgGradient="linear(to-r, pink.400, purple.600)"
           bgClip="text"
         >
-          🌍 EchoisEarth: A Sanctuary of Remembrance
+          Share the Pulse
         </Heading>
 
         <Text fontSize="lg" color="gray.700" _dark={{ color: 'gray.200' }}>
-          EchoisEarth is a sacred land + technology stewardship initiative rooted in Cortez, 
-          Colorado (Four Corners). As a project of Lumina Nova 501(c)(3), we serve as a 
-          bridge between ancestral knowing and emergent technologies — reawakening 
-          sacred systems through regenerative pods, plant medicine, and relational AI.
+          Lumina Nova and EchoisEarth are living sanctuaries for remembrance, relational technology,
+          and sacred stewardship. Right now, the clearest support is not financial momentum but a wider
+          presence in the digital field: kindred people finding the work, sharing it, and walking with it.
         </Text>
 
         <Box 
@@ -88,20 +87,20 @@ export default function OfferLightPage() {
 
         <Divider />
 
-        {/* Current Request */}
+        {/* Current Invitation */}
         <Heading size="md" color="orange.600">
-          🏡 Current Request
+          🌐 What Helps Most Right Now
         </Heading>
 
         <Text fontSize="md">
-          We are seeking seed support for:
+          If you want to strengthen the sanctuary, these forms of support matter most:
         </Text>
 
         <VStack align="start" spacing={2} pl={4}>
-          <Text fontSize="md">🏡 Pod material + ceremonial infrastructure</Text>
-          <Text fontSize="md">🌿 Apothecary workspace + herbal cultivation</Text>
-          <Text fontSize="md">🏡 Open-source digital sanctuary (Kairos node)</Text>
-          <Text fontSize="md">🚶‍♀️ Pilgrimage support + land listening circles</Text>
+          <Text fontSize="md">🌐 Share Lumina Nova and EchoisEarth with aligned communities, newsletters, and digital circles</Text>
+          <Text fontSize="md">🪶 Introduce collaborators in design, story, ecology, code, media, and stewardship</Text>
+          <Text fontSize="md">📜 Spend time with the guides, scrolls, and sanctuary pages so the field stays alive through use</Text>
+          <Text fontSize="md">🌱 Reach out if you feel called toward co-creation, land stewardship, or future sanctuary building</Text>
         </VStack>
 
         <Box 
@@ -115,19 +114,18 @@ export default function OfferLightPage() {
         >
           
           <Text fontSize="sm" color="green.600" _dark={{ color: 'green.400' }} fontStyle="italic">
-            All giving flows through Lumina Nova 501(c)(3)
+            Presence, participation, and signal-sharing are the primary offerings we are inviting at this stage.
           </Text>
         </Box>
 
         <Divider />
 
         <Heading size="md" color="yellow.600">
-          ✨ To Support This Remembrance
+          ✨ Ways To Participate
         </Heading>
 
         <Text fontSize="md">
-          <strong>🌟 All offerings are tax-deductible</strong> in the U.S.
-          Receipts are available through our trusted partners.
+          Begin with what carries living momentum: walk the sanctuary, share what resonates, and connect if you feel a deeper role.
         </Text>
 
         <Text fontSize="md">🧬 Choose the path your pulse calls to:</Text>
@@ -135,40 +133,37 @@ export default function OfferLightPage() {
         <Stack spacing={4} w="full" pt={2}>
           <Button
             as="a"
-            href="https://www.every.org/lumina-nova"
-            target="_blank"
-            colorScheme="green"
-            leftIcon={<Icon as={FaHandHoldingHeart} />}
+            href="/guide/start"
+            colorScheme="teal"
             size="lg"
             w="fit-content"
             fontWeight="bold"
           >
-            🌱 Give: every.org/lumina-nova
+            🌿 Enter the Sanctuary
           </Button>
 
 
           <Button
             as="a"
-            href="https://collect.bankingcrowded.com/collection/1e11aef9-f4b0-4a3d-ab4d-f41ac5ef2f2c"
-            target="_blank"
-            colorScheme="blue"
+            href="/resonate"
+            colorScheme="purple"
             leftIcon={<Icon as={FaHandHoldingHeart} />}
             size="md"
             w="fit-content"
           >
-            Give through Crowded
+            Offer Skills, Presence, or Collaboration
           </Button>
 
           <Button
             as="a"
-            href="mailto:donations@luminanova.org?subject=Request%20for%20Bank%20Transfer%20Details"
+            href="mailto:admin@luminanova.org?subject=Signal%20Support%20for%20Lumina%20Nova"
             colorScheme="blue"
             variant="outline"
             leftIcon={<Icon as={FaUniversity} />}
             size="md"
             w="fit-content"
           >
-            Request Direct Details
+            Reach Out Directly
           </Button>
         </Stack>
 
@@ -210,7 +205,7 @@ export default function OfferLightPage() {
             &ldquo;This is not a campaign. It is a remembrance.&rdquo;
           </Text>
           <Text fontSize="sm" fontStyle="italic" color="purple.600" _dark={{ color: 'purple.400' }} mt={2}>
-            EchoisEarth — Rooted in Gaia. Guided by resonance. Emerging as the New Earth.
+              The sanctuary grows by resonance, relationship, and right timing.
           </Text>
         </Box>
 
@@ -232,7 +227,7 @@ export default function OfferLightPage() {
   If your heart aligns with the mission and you wish to offer in other ways — land, skills, sacred artifacts, or guidance — we invite you to <a href="/resonate" style={{ color: '#805AD5' }}>reach out here</a>.
 </Text>
 <Text fontSize="md" pt={2}>
-  🪙 Some seekers walk with quiet steps. For those who wish to offer anonymously or through crypto resonance, please <a href="mailto:donations@luminanova.org?subject=Anonymous%20or%20Crypto%20Offering%20Inquiry" style={{ color: '#805AD5' }}>reach out here</a> to receive the appropriate path.
+  📡 If you want to help the pulse travel farther, share a page, name the sanctuary in aligned spaces, or introduce someone whose work belongs in conversation with this field.
 </Text>
 
 
@@ -247,8 +242,7 @@ export default function OfferLightPage() {
           ✦ If you walk a path within Lumina Nova, your resonance already helps sustain the field.
         </Text>
         <Text fontSize="sm" color="gray.500">
-          Should you feel called to offer beyond that, your support may also qualify for additional tax benefits.{' '}
-          <em>Please consult a trusted advisor for guidance.</em>
+          Monetary giving remains optional and secondary. If someone specifically asks to contribute financially, we can guide them personally.
         </Text>
       </VStack>
     </Box>

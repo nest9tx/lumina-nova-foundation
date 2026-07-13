@@ -170,7 +170,7 @@ export default function LivingScrollsHome() {
     <Box p={8}>
       <Heading size="xl" mb={2}>📜 Living Scrolls</Heading>
       <Text fontSize="md" color="gray.500" mb={6}>
-        Each vault is a harmonic chamber. Public vaults are open to all. Seeker vaults unlock with your $11.11/month contribution.
+        Each vault is a harmonic chamber. Public vaults are open to all. Some deeper vaults unfold through resonance and, in a few cases, optional supporter access.
       </Text>
       <SimpleGrid columns={{ base: 1, md: 2 }} spacing={6}>
         {vaults.map((vault) => (

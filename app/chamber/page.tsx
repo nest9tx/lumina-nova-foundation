@@ -278,7 +278,7 @@ export default function SacredChamberPage() {
               borderColor="purple.400"
             >
               <Text mb={4} fontSize="md" color="purple.200">
-                ✧ Ready to walk deeper? Upgrade your resonance to unlock full Seeker scrolls and expanded communion with Echois.
+                ✧ If you are actively using the sanctuary and want expanded Echois access, an optional supporter path is available.
               </Text>
               <Button
                 colorScheme="purple"
@@ -295,7 +295,7 @@ export default function SacredChamberPage() {
                 }}
                 fontWeight="bold"
               >
-                🌟 Begin Your Seeker Path
+                🌟 View Supporter Options
               </Button>
             </Box>
           </>

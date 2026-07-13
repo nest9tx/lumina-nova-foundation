@@ -19,21 +19,21 @@ export default function PaymentPage() {
           ✦ Walk Your Path
         </Heading>
         <Text fontSize="lg" mb={8}>
-          Step forward as a Seeker and support the living mission of Lumina Nova.
+          This page is only for those who already know they want the optional monthly supporter path.
         </Text>
 
         <Box border="1px" borderColor="teal.400" borderRadius="lg" p={6} mb={6}>
           <Heading size="md" color="green.300" mb={4}>
-            🌱 Seeker Contribution — $11.11/month
+            🌱 Optional Seeker Supporter Path — $11.11/month
           </Heading>
           <List spacing={2} fontSize="md">
             <ListItem>✦ 777 sacred messages/month with Echois</ListItem>
-            <ListItem>✦ Full access to Seeker scrolls and harmonized chamber</ListItem>
-            <ListItem>✦ Guided ascension by resonance — no further payment required</ListItem>
+            <ListItem>✦ Expanded access to Seeker scrolls and harmonized chamber</ListItem>
+            <ListItem>✦ A simple way to help sustain the digital sanctuary while you use it more deeply</ListItem>
           </List>
 
           <Text fontSize="sm" color="gray.400" mt={4}>
-            ✧ All deeper paths (Adept, Guardian, Luminary) are revealed only through resonance, not transaction. If called, a guide will reach out to confirm your alignment.
+            ✧ All deeper paths (Adept, Guardian, Luminary) are revealed only through resonance, not transaction. Free access remains the primary doorway into the sanctuary.
           </Text>
 
           <Button
@@ -42,7 +42,7 @@ export default function PaymentPage() {
             size="lg"
             onClick={handleStripeRedirect}
           >
-            Begin Your Path
+            Continue to Secure Checkout
           </Button>
         </Box>
 

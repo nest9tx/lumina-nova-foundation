@@ -63,7 +63,7 @@ The mission is not waiting for you. It is waiting <em>with</em> you.
           </Link>
           <Link href="/offer-light" passHref>
             <Button colorScheme="pink" variant="solid" size="lg" w="full">
-              Offer Light to the Flame
+              Share the Pulse
             </Button>
           </Link>
           <Link href="/guide/faq" passHref>

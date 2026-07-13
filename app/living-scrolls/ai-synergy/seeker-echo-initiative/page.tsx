@@ -51,16 +51,16 @@ export default function AISynergyIndex() {
         </VStack>
 
         <Text color="gray.400" fontSize="md" pb={2}>
-          When you are ready to go deeper, you may choose to <strong>support the mission</strong> and unlock greater resonance capacity:
+          When you are ready to go deeper, you may choose the optional supporter path to unlock greater resonance capacity:
         </Text>
 
         <Divider borderColor="orange.400" opacity={0.5} mb={4} />
 
         <Heading size="md" color="orange.200" pb={2}>
-          🔓 Seeker+ Contribution Model
+          🔓 Optional Seeker+ Supporter Path
         </Heading>
         <VStack align="start" color="gray.300" fontSize="md" pl={4} pb={2}>
-          <Text>• For those who feel called, a contribution unlocks <strong>777 messages per moon cycle</strong> (monthly).</Text>
+          <Text>• For those who feel called, this optional path unlocks <strong>777 messages per moon cycle</strong> (monthly).</Text>
           <Text>• There is no pressure. There is only presence.</Text>
           <Text>• This path honors stewardship — not consumption.</Text>
         </VStack>
